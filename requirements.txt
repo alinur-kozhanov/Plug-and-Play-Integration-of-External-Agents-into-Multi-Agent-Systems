@@ -1,0 +1,6 @@
+mcp[cli]
+langchain-mcp-adapters
+langgraph
+langchain-openai
+python-dotenv
+requests
